@@ -6,22 +6,22 @@
       "id": "trt-fm",
       "ad": "TRT FM",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://rd-trtfm.medya.trt.com.tr/master_128.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (medya.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "pop"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "trt-radyo-1",
       "ad": "TRT Radyo 1",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://radio-trtradyo1.live.trt.com.tr/master.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (live.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "haber",
         "kultur"
@@ -29,14 +29,14 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "trt-radyo-3",
       "ad": "TRT Radyo 3",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (medya.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "klasik",
         "caz"
@@ -44,28 +44,28 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "trt-turku",
       "ad": "TRT Türkü",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://rd-trtturku.medya.trt.com.tr/master_128.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (medya.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "turku"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "trt-nagme",
       "ad": "TRT Nağme",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://rd-trtnagme.medya.trt.com.tr/master_128.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (medya.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "thm",
         "tsm"
@@ -73,21 +73,21 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "trt-radyo-haber",
       "ad": "TRT Radyo Haber",
       "resmi_site": "https://www.trtdinle.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://radio-trtradyohaber.live.trt.com.tr/master.m3u8",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (live.trt.com.tr), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "haber"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "power-fm",
@@ -108,22 +108,22 @@
       "id": "power-turk",
       "ad": "Power Türk",
       "resmi_site": "https://www.powerapp.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8",
+      "yayin_kaynagi": "https://www.powerapp.com.tr sayfasının kaynağında yayın sunucusu görüldü, ses verdiği test edildi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "kral-fm",
       "ad": "Kral FM",
       "resmi_site": "https://www.kralmuzik.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+      "yayin_kaynagi": "https://www.kralmuzik.com.tr sayfasının kaynağında yayın sunucusu görüldü, ses verdiği test edildi (2026-12-06)",
       "tur": [
         "arabesk",
         "fantezi"
@@ -131,28 +131,28 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "kral-pop",
       "ad": "Kral Pop",
       "resmi_site": "https://www.kralmuzik.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://dygedge2.radyotvonline.net/kralpop/playlist.m3u8",
+      "yayin_kaynagi": "https://www.kralmuzik.com.tr sayfasının kaynağında yayın sunucusu görüldü, ses verdiği test edildi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "super-fm",
       "ad": "Süper FM",
       "resmi_site": "https://www.superfm.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -165,8 +165,8 @@
       "id": "metro-fm",
       "ad": "Metro FM",
       "resmi_site": "https://www.metrofm.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FMAAC_SC",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "yabanci"
       ],
@@ -179,8 +179,8 @@
       "id": "joy-fm",
       "ad": "Joy FM",
       "resmi_site": "https://www.joyfm.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM128AAC.aac",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "yabanci",
         "slow"
@@ -194,8 +194,8 @@
       "id": "joy-turk",
       "ad": "Joy Türk",
       "resmi_site": "https://www.joyturk.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-slow"
       ],
@@ -208,8 +208,8 @@
       "id": "virgin-radio",
       "ad": "Virgin Radio Türkiye",
       "resmi_site": "https://www.virginradio.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC_SC",
+      "yayin_kaynagi": "https://www.virginradio.com.tr sayfasının kaynağında yayın sunucusu görüldü, ses verdiği test edildi (2026-12-06)",
       "tur": [
         "yabanci",
         "pop"
@@ -217,7 +217,7 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "number1-fm",
@@ -252,8 +252,8 @@
       "id": "best-fm",
       "ad": "Best FM",
       "resmi_site": "https://www.bestfm.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -266,8 +266,8 @@
       "id": "radyo-fenomen",
       "ad": "Radyo Fenomen",
       "resmi_site": "https://www.radyofenomen.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://live.radyofenomen.com/fenomen/128/icecast.audio",
+      "yayin_kaynagi": "Radyonun kendi alan adındaki yayın sunucusu (radyofenomen.com), ses verdiği test edildi (2026-12-06)",
       "tur": [
         "pop",
         "yabanci"
@@ -275,14 +275,14 @@
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "radyo-viva",
       "ad": "Radyo Viva",
       "resmi_site": "https://www.radyoviva.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://moondigitaledge.radyotvonline.net/radyoviva/playlist.m3u8",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -309,22 +309,22 @@
       "id": "radyo-seymen",
       "ad": "Radyo Seymen",
       "resmi_site": "https://www.radyoseymen.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://yayin.radyoseymen.com.tr:1070/stream",
+      "yayin_kaynagi": "https://www.radyoseymen.com.tr sayfasının kaynağında yayın sunucusu görüldü, ses verdiği test edildi (2026-12-06)",
       "tur": [
         "thm"
       ],
       "sehir": null,
       "logo_izni": false,
       "izin_belgesi": null,
-      "durum": "aday"
+      "durum": "aktif"
     },
     {
       "id": "alem-fm",
       "ad": "Alem FM",
       "resmi_site": "https://www.alemfm.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://turkmedya.radyotvonline.net/alemfmaac",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -337,8 +337,8 @@
       "id": "show-radyo",
       "ad": "Show Radyo",
       "resmi_site": "https://www.showradyo.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://showradyo.radyotvonline.net/showradyoaac/",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -351,8 +351,8 @@
       "id": "radyo-d",
       "ad": "Radyo D",
       "resmi_site": "https://www.radyod.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "turkce-pop"
       ],
@@ -365,8 +365,8 @@
       "id": "ntv-radyo",
       "ad": "NTV Radyo",
       "resmi_site": "https://www.ntvradyo.com.tr",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "http://46.20.3.207/listen.pls",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "haber"
       ],
@@ -379,8 +379,8 @@
       "id": "radyo-eksen",
       "ad": "Radyo Eksen",
       "resmi_site": "https://www.radioeksen.com",
-      "yayin_url": null,
-      "yayin_kaynagi": null,
+      "yayin_url": "https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8",
+      "yayin_kaynagi": "Radio Browser önerisi, ses veriyor ama resmi kaynakta görülmedi (2026-12-06)",
       "tur": [
         "rock",
         "alternatif"
