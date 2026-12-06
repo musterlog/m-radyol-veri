@@ -1,0 +1,413 @@
+{
+  "surum": 1,
+  "guncelleme": "2026-12-06",
+  "istasyonlar": [
+    {
+      "id": "trt-fm",
+      "ad": "TRT FM",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "trt-radyo-1",
+      "ad": "TRT Radyo 1",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "haber",
+        "kultur"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "trt-radyo-3",
+      "ad": "TRT Radyo 3",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "klasik",
+        "caz"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "trt-turku",
+      "ad": "TRT Türkü",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turku"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "trt-nagme",
+      "ad": "TRT Nağme",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "thm",
+        "tsm"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "trt-radyo-haber",
+      "ad": "TRT Radyo Haber",
+      "resmi_site": "https://www.trtdinle.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "haber"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "power-fm",
+      "ad": "Power FM",
+      "resmi_site": "https://www.powerapp.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "pop",
+        "yabanci"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "power-turk",
+      "ad": "Power Türk",
+      "resmi_site": "https://www.powerapp.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "kral-fm",
+      "ad": "Kral FM",
+      "resmi_site": "https://www.kralmuzik.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "arabesk",
+        "fantezi"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "kral-pop",
+      "ad": "Kral Pop",
+      "resmi_site": "https://www.kralmuzik.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "super-fm",
+      "ad": "Süper FM",
+      "resmi_site": "https://www.superfm.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "metro-fm",
+      "ad": "Metro FM",
+      "resmi_site": "https://www.metrofm.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "yabanci"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "joy-fm",
+      "ad": "Joy FM",
+      "resmi_site": "https://www.joyfm.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "yabanci",
+        "slow"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "joy-turk",
+      "ad": "Joy Türk",
+      "resmi_site": "https://www.joyturk.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-slow"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "virgin-radio",
+      "ad": "Virgin Radio Türkiye",
+      "resmi_site": "https://www.virginradio.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "yabanci",
+        "pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "number1-fm",
+      "ad": "Number1 FM",
+      "resmi_site": "https://www.numberone.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "yabanci",
+        "pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "number1-turk",
+      "ad": "Number1 Türk",
+      "resmi_site": "https://www.numberone.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "best-fm",
+      "ad": "Best FM",
+      "resmi_site": "https://www.bestfm.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "radyo-fenomen",
+      "ad": "Radyo Fenomen",
+      "resmi_site": "https://www.radyofenomen.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "pop",
+        "yabanci"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "radyo-viva",
+      "ad": "Radyo Viva",
+      "resmi_site": "https://www.radyoviva.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "slow-turk",
+      "ad": "Slow Türk",
+      "resmi_site": "https://www.slowturk.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-slow"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "radyo-seymen",
+      "ad": "Radyo Seymen",
+      "resmi_site": "https://www.radyoseymen.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "thm"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "alem-fm",
+      "ad": "Alem FM",
+      "resmi_site": "https://www.alemfm.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "show-radyo",
+      "ad": "Show Radyo",
+      "resmi_site": "https://www.showradyo.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "radyo-d",
+      "ad": "Radyo D",
+      "resmi_site": "https://www.radyod.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "turkce-pop"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "ntv-radyo",
+      "ad": "NTV Radyo",
+      "resmi_site": "https://www.ntvradyo.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "haber"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "radyo-eksen",
+      "ad": "Radyo Eksen",
+      "resmi_site": "https://www.radioeksen.com",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "rock",
+        "alternatif"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    },
+    {
+      "id": "apacik-radyo",
+      "ad": "Apaçık Radyo",
+      "resmi_site": "https://apacikradyo.com.tr",
+      "yayin_url": null,
+      "yayin_kaynagi": null,
+      "tur": [
+        "alternatif",
+        "kultur"
+      ],
+      "sehir": null,
+      "logo_izni": false,
+      "izin_belgesi": null,
+      "durum": "aday"
+    }
+  ],
+  "radiobrowser_engel": {
+    "uuid": [],
+    "alan_adi": []
+  }
+}
